@@ -1,0 +1,26 @@
+# Hardware
+
+Personal folder archive.
+
+- [Hardware/A Practical Introduction to Hardware_ Software Codesign.pdf](Hardware/A%20Practical%20Introduction%20to%20Hardware_%20Software%20Codesign.pdf)
+- [Hardware/A+ Guide to Hardware_.pdf](Hardware/A%2B%20Guide%20to%20Hardware_.pdf)
+- [Hardware/ARM Assembly Language with Hardware Experiments.pdf](Hardware/ARM%20Assembly%20Language%20with%20Hardware%20Experiments.pdf)
+- [Hardware/Basic Electronic Components and Hardware_.pdf](Hardware/Basic%20Electronic%20Components%20and%20Hardware_.pdf)
+- [Hardware/Computer Arithmetic_.pdf](Hardware/Computer%20Arithmetic_.pdf)
+- [Hardware/Computer Graphics_.pdf](Hardware/Computer%20Graphics_.pdf)
+- [Hardware/Computer Science Made Simple_.pdf](Hardware/Computer%20Science%20Made%20Simple_.pdf)
+- [Hardware/Computer Science_.pdf](Hardware/Computer%20Science_.pdf)
+- [Hardware/Computer Security Techniques to Defeat Hackers.pdf](Hardware/Computer%20Security%20Techniques%20to%20Defeat%20Hackers.pdf)
+- [Hardware/Designing Embedded Hardware_.pdf](Hardware/Designing%20Embedded%20Hardware_.pdf)
+- [Hardware/Embedded Hardware_.pdf](Hardware/Embedded%20Hardware_.pdf)
+- [Hardware/Handmade Electronic Music.pdf](Hardware/Handmade%20Electronic%20Music.pdf)
+- [Hardware/Hardware and Computer Organization_.pdf](Hardware/Hardware%20and%20Computer%20Organization_.pdf)
+- [Hardware/Hardware Bible_.pdf](Hardware/Hardware%20Bible_.pdf)
+- [Hardware/Hardware for Soft Computing and Soft Computing for Hardware_.pdf](Hardware/Hardware%20for%20Soft%20Computing%20and%20Soft%20Computing%20for%20Hardware_.pdf)
+- [Hardware/Hardware Hacking_.pdf](Hardware/Hardware%20Hacking_.pdf)
+- [Hardware/Hardware Hacking_(1).pdf](Hardware/Hardware%20Hacking_(1).pdf)
+- [Hardware/JavaScript on Things_.pdf](Hardware/JavaScript%20on%20Things_.pdf)
+- [Hardware/PC Hardware_.pdf](Hardware/PC%20Hardware_.pdf)
+- [Hardware/Principles of Computer Hardware_.pdf](Hardware/Principles%20of%20Computer%20Hardware_.pdf)
+- [Hardware/The Art of Hardware Architecture_.pdf](Hardware/The%20Art%20of%20Hardware%20Architecture_.pdf)
+- [Hardware/The Hardware Book.pdf](Hardware/The%20Hardware%20Book.pdf)
